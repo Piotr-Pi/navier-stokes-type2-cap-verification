@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software or numerical profile data, please cite it as below."
+type: software
+title: "Computer-Assisted Proof (CAP) Verification of Type II Self-Similar Blowup Profile for 3D Navier-Stokes Equations"
+version: 1.1.0
+date-released: 2026-12-13
+authors:
+  - family-names: "Guja"
+    given-names: "Piotr"
+license: MIT
+keywords:
+  - "Navier-Stokes equations"
+  - "Type II self-similar blowup"
+  - "Computer-assisted proof"
+  - "Interval arithmetic"
+  - "Sobolev error bounds"
