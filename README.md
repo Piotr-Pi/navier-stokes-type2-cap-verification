@@ -7,7 +7,7 @@ Piotr Guja
 This repository contains the numerical profile data and rigorous interval-arithmetic verification source codes (CPU and CUDA) for a Type II self-similar blowup profile $U(\xi)$ with scaling parameters $\alpha = 0.4$, $\beta = 0.6$, and viscosity $\nu = 0.01$.
 
 ## Repository Contents
-- `profile_U.txt` — Numerical grid data ($\xi$, $U(\xi)$, $U'(\xi)$, $U''(\xi)$) across 2045 grid points.
+- `profile_U.txt` — Numerical grid data ($\xi$, $U(\xi)$, $U'(\xi)$, $U^{\prime\prime}(\xi)$) across 2045 grid points.
 * `main.cpp` — Standalone CPU interval-arithmetic verification suite (`CPUInterval`), Sobolev discretization error bounds ($C_S = 0.125$), and $C^2$ asymptotic tail stitching verification at $\xi_{\text{match}} = 3.00$.
 * `kernel.cu` — CUDA GPU implementation of the interval verification kernel.
 * `generate_profile.cpp` — Numerical solver generating the self-similar profile grid.
